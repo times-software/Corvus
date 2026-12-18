@@ -487,7 +487,7 @@ class PyMatGen(Handler):
             elif 'vasp_xml' in input:
                 file_path=Path(input['vasp_xml'])
                 vr = Vasprun(input['vasp_xml'])
-                struct = vr.structures[input['vasp_snapshot'][0][0]]
+                struct = vr.structures[int(input['vasp_snapshot'][0][0])]
                 #print(struct)
                 if 'vasp_outcar' in input: 
                    file_path=Path(input['vasp_outcar'])
@@ -499,7 +499,7 @@ class PyMatGen(Handler):
             elif 'vasp_xdatcar' in input:
                 file_path=Path(input['vasp_xdatcar'])
                 xc = Xdatcar(file_path)
-                struct = xc.structures[input['vasp_snapshot'][0][0]]
+                struct = xc.structures[int(input['vasp_snapshot'][0][0])]
                 if 'vasp_outcar' in input: 
                    file_path=Path(input['vasp_outcar'])
                    oc = Outcar(file_path)
