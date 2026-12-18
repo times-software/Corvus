@@ -1,5 +1,5 @@
 Last Active Tag: v1.3.4
-Commit Hash: 7980032e043ed096b704d659c5f406888b7f5cb6
+Commit Hash: 5ddfd8a8f961d9faabdbf76449c7675fc6a4f15a
 Branch: master
 Trigger Event: push
 Archived At: 
